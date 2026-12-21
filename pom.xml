@@ -12,13 +12,13 @@
     <parent>
         <groupId>com.flowlogix</groupId>
         <artifactId>glassfish-pom</artifactId>
-        <version>157</version>
+        <version>159</version>
     </parent>
 
     <properties>
         <!-- Override target java release -->
         <!-- <maven.compiler.release>25</maven.compiler.release> -->
-        <flowlogix.bom.version>156</flowlogix.bom.version>
+        <flowlogix.bom.version>157</flowlogix.bom.version>
         <flowlogix.depchain.version>136</flowlogix.depchain.version>
         <flowlogix.version>11.9</flowlogix.version>
         <arquillian.graphene.version>3.0.1.Final</arquillian.graphene.version>
